@@ -1,4 +1,8 @@
 # Experiment 4: DeFi Lending and Borrowing Protocol
+
+## Name: Rajathurai K
+## Reg.no: 212225100036
+
 # Aim:
 To build a decentralized lending protocol where users can deposit assets to earn interest and borrow assets by providing collateral. This experiment introduces concepts like overcollateralization, liquidity pools, and interest accrual in DeFi.
 
@@ -82,6 +86,9 @@ Users can borrow ETH by providing collateral.
 
 If collateral < 150% of borrowed amount, liquidators can seize the collateral.
 
+<img width="1917" height="892" alt="image" src="https://github.com/user-attachments/assets/2f7cda7a-8fa2-4e00-b35d-01d7e83acfa2" />
+
+
 
 
 # High-Level Overview:
@@ -94,4 +101,6 @@ Introduces risk management: overcollateralization and liquidation.
 Directly related to DeFi protocols like Aave and Compound.
 
 # RESULT : 
+
+Hence, the De-Fi lending protocol is successfully deployed and executed.
 
